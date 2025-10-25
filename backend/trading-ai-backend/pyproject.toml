@@ -1,0 +1,37 @@
+[tool.poetry]
+name = "app"
+version = "0.1.0"
+description = ""
+authors = ["Devin AI <158243242+devin-ai-integration[bot]@users.noreply.github.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.15"
+fastapi = {extras = ["standard"], version = "^0.120.0"}
+psycopg = {extras = ["binary"], version = "^3.2.11"}
+redis = "^7.0.0"
+celery = "^5.5.3"
+flower = "^2.0.1"
+python-jose = {extras = ["cryptography"], version = "^3.5.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+python-multipart = "^0.0.20"
+websockets = "^15.0.1"
+langchain = "^1.0.2"
+langchain-openai = "^1.0.1"
+langchain-anthropic = "^1.0.0"
+langgraph = "^1.0.1"
+faiss-cpu = "^1.12.0"
+pillow = "^12.0.0"
+easyocr = "^1.7.2"
+opencv-python-headless = ">=4.8.0,<4.10.0"
+numpy = ">=1.24.0,<2.0.0"
+pandas = "^2.3.3"
+pydantic-settings = "^2.11.0"
+python-dotenv = "^1.1.1"
+aioredis = "^2.0.1"
+slowapi = "^0.1.9"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
